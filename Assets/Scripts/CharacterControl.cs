@@ -1,22 +1,26 @@
 using Unity.VisualScripting;
 using UnityEngine;
+using UnityEngine.Windows;
+using Input = UnityEngine.Input;
 
 public class CharacterControl : MonoBehaviour
 {
+    public float walkingAccel = 1.5f;
     public float acceleration = 1.5f;
     public float maxSpeed = 5f;
     public float jumpForce = 5f;
     public bool onGround = false;  
     public Vector3 velocity = Vector3.zero;
-    public float decceleration = 2f;
+    public float deceleration = 2f;
     public float iFrameDuration = 3f;
     public int hp = 3;
     bool vulnerable = true;
     float iFrameTimer = 0f;
-    [Serialize] private Vector3 checkpoint;
-    [Serialize] private Vector3 lastPosition;
+    public Vector3 checkpoint;
     public bool control;
     public int boneCount = 0;
+    private float input;
+
 
     private void Start()
     {
@@ -27,29 +31,43 @@ public class CharacterControl : MonoBehaviour
     {
         if (control)
         {
-            if (Input.GetKey(KeyCode.A))
+            if (onGround)
             {
-                velocity.x = Mathf.Max(velocity.x - acceleration * Time.deltaTime, -maxSpeed);
-            }
-            if (Input.GetKey(KeyCode.D))
-            {
-                velocity.x = Mathf.Min(velocity.x + acceleration * Time.deltaTime, maxSpeed);
-            }
-            if (Input.GetKey(KeyCode.Space) && onGround)
-            {
-                velocity.y = jumpForce;
-                onGround = false;
-            }
-            if (!onGround)
-            {
-                SetLastPosition();
+                input = Input.GetKey(KeyCode.D) ? 1f : Input.GetKey(KeyCode.A) ? -1f : 0f;
+
+                // Acceleration
+                if (input != 0f)
+                {
+                    velocity.x = Mathf.MoveTowards(
+                    velocity.x,
+                    input * maxSpeed,
+                    acceleration * Time.deltaTime
+                    );
+                }
+                else
+                {
+                    // Deceleration (friction)
+                    velocity.x = Mathf.MoveTowards(
+                    velocity.x,
+                    0f,
+                    deceleration * Time.deltaTime
+                    );
+                }
+                if (Input.GetKey(KeyCode.Space) && onGround)
+                {
+                    velocity.y = jumpForce;
+                    onGround = false;
+                }
+                if (Input.GetKey(KeyCode.LeftShift))
+                {
+                    acceleration += acceleration * 0.5f;
+                }
+                else
+                    acceleration = walkingAccel;
             }
 
             gameObject.transform.position += velocity * Time.deltaTime;
-
-            velocity.x = Mathf.MoveTowards(velocity.x, 0, decceleration * Time.deltaTime);
-            velocity.z = Mathf.MoveTowards(velocity.z, 0, decceleration * Time.deltaTime);
-        }
+    }
 
 
         if (!vulnerable)
@@ -86,29 +104,10 @@ public class CharacterControl : MonoBehaviour
         checkpoint = point;
     }
 
-    public void SetLastPosition()
-    {
-        lastPosition = gameObject.transform.position;
-        if (velocity.x >= 0)
-        {
-            lastPosition.x -= 5f;
-        }
-        else
-        {
-            lastPosition.x += 5f;
-        }
-    }
-
 
     public void RespawnFromCheckPoint()
     {
         transform.position = checkpoint;
-        velocity = Vector3.zero;
-    }
-
-    public void RespawnFromLastPosition()
-    {
-        transform.position = lastPosition;
         velocity = Vector3.zero;
     }
 }

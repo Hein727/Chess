@@ -3,24 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\2240705\\Desktop\\Projects\\Chess\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{501BD3FF-7F48-2366-810A-1677FF50E37F}|Assembly-CSharp.csproj|C:\\Users\\2240705\\Desktop\\Projects\\Chess\\assets\\scripts\\charactercontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{501BD3FF-7F48-2366-810A-1677FF50E37F}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\charactercontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{501BD3FF-7F48-2366-810A-1677FF50E37F}|Assembly-CSharp.csproj|c:\\users\\2240705\\desktop\\projects\\chess\\assets\\scripts\\shootingenemies.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{501BD3FF-7F48-2366-810A-1677FF50E37F}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\shootingenemies.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{501BD3FF-7F48-2366-810A-1677FF50E37F}|Assembly-CSharp.csproj|c:\\users\\2240705\\desktop\\projects\\chess\\assets\\scripts\\elevator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{501BD3FF-7F48-2366-810A-1677FF50E37F}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\elevator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{501BD3FF-7F48-2366-810A-1677FF50E37F}|Assembly-CSharp.csproj|C:\\Users\\2240705\\Desktop\\Projects\\Chess\\assets\\scripts\\bullet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{501BD3FF-7F48-2366-810A-1677FF50E37F}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\bullet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{501BD3FF-7F48-2366-810A-1677FF50E37F}|Assembly-CSharp.csproj|c:\\users\\2240705\\desktop\\projects\\chess\\assets\\scripts\\deathbox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{501BD3FF-7F48-2366-810A-1677FF50E37F}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\deathbox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{501BD3FF-7F48-2366-810A-1677FF50E37F}|Assembly-CSharp.csproj|C:\\Users\\2240705\\Desktop\\Projects\\Chess\\assets\\scripts\\mariocamera.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{501BD3FF-7F48-2366-810A-1677FF50E37F}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\mariocamera.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{501BD3FF-7F48-2366-810A-1677FF50E37F}|Assembly-CSharp.csproj|C:\\Users\\2240705\\Desktop\\Projects\\Chess\\assets\\scripts\\ouchies.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{501BD3FF-7F48-2366-810A-1677FF50E37F}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\ouchies.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -30,11 +22,24 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ShootingEnemies.cs",
+              "DocumentMoniker": "C:\\Users\\2240705\\Desktop\\Projects\\Chess\\Assets\\Scripts\\ShootingEnemies.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\ShootingEnemies.cs",
+              "ToolTip": "C:\\Users\\2240705\\Desktop\\Projects\\Chess\\Assets\\Scripts\\ShootingEnemies.cs",
+              "RelativeToolTip": "Assets\\Scripts\\ShootingEnemies.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAADwvxYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T07:01:38.384Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -44,61 +49,22 @@
               "RelativeDocumentMoniker": "Assets\\Scripts\\DeathBox.cs",
               "ToolTip": "C:\\Users\\2240705\\Desktop\\Projects\\Chess\\Assets\\Scripts\\DeathBox.cs",
               "RelativeToolTip": "Assets\\Scripts\\DeathBox.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAADwvxEAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-01-29T07:04:26.723Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Ouchies.cs",
-              "DocumentMoniker": "C:\\Users\\2240705\\Desktop\\Projects\\Chess\\Assets\\Scripts\\Ouchies.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\Ouchies.cs",
-              "ToolTip": "C:\\Users\\2240705\\Desktop\\Projects\\Chess\\Assets\\Scripts\\Ouchies.cs",
-              "RelativeToolTip": "Assets\\Scripts\\Ouchies.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-29T05:51:32.466Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "CharacterControl.cs",
-              "DocumentMoniker": "C:\\Users\\2240705\\Desktop\\Projects\\Chess\\Assets\\Scripts\\CharacterControl.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\CharacterControl.cs",
-              "ToolTip": "C:\\Users\\2240705\\Desktop\\Projects\\Chess\\Assets\\Scripts\\CharacterControl.cs",
-              "RelativeToolTip": "Assets\\Scripts\\CharacterControl.cs",
-              "ViewState": "AgIAAFIAAAAAAAAAAAAUwHAAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-29T04:51:04.69Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "Elevator.cs",
-              "DocumentMoniker": "C:\\Users\\2240705\\Desktop\\Projects\\Chess\\Assets\\Scripts\\Elevator.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\Elevator.cs",
-              "ToolTip": "C:\\Users\\2240705\\Desktop\\Projects\\Chess\\Assets\\Scripts\\Elevator.cs",
-              "RelativeToolTip": "Assets\\Scripts\\Elevator.cs",
-              "ViewState": "AgIAACYAAAAAAAAAAAAQwCwAAAAAAAAAAAAAAA==",
+              "Title": "Bullet.cs",
+              "DocumentMoniker": "C:\\Users\\2240705\\Desktop\\Projects\\Chess\\Assets\\Scripts\\Bullet.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Bullet.cs",
+              "ToolTip": "C:\\Users\\2240705\\Desktop\\Projects\\Chess\\Assets\\Scripts\\Bullet.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Bullet.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-29T04:39:59.302Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "MarioCamera.cs",
-              "DocumentMoniker": "C:\\Users\\2240705\\Desktop\\Projects\\Chess\\Assets\\Scripts\\MarioCamera.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\MarioCamera.cs",
-              "ToolTip": "C:\\Users\\2240705\\Desktop\\Projects\\Chess\\Assets\\Scripts\\MarioCamera.cs",
-              "RelativeToolTip": "Assets\\Scripts\\MarioCamera.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAArAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-29T00:50:32.899Z",
+              "WhenOpened": "2026-01-30T06:54:56.812Z",
               "EditorCaption": ""
             }
           ]

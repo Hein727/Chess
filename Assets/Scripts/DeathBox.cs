@@ -7,7 +7,7 @@ public class DeathBox : MonoBehaviour
         if(collision.collider.CompareTag("Player"))
         {
             collision.collider.GetComponent<CharacterControl>().TakeDamage();
-            collision.collider.GetComponent<CharacterControl>().RespawnFromLastPosition();
+            collision.collider.GetComponent<CharacterControl>().RespawnFromCheckPoint();
         }
         else
         {

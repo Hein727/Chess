@@ -61,13 +61,26 @@
     <Analyzer Include="C:\Program Files\Unity\Hub\Editor\6000.3.4f1\Editor\Data\Tools\BuildPipeline\Unity.SourceGenerators\Unity.UIToolkit.SourceGenerator.dll" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Assets\Scripts\HurtBox.cs" />
     <Compile Include="Assets\Scripts\Ouchies.cs" />
     <Compile Include="Assets\Scripts\CharacterControl.cs" />
+    <Compile Include="Assets\Scripts\ShootingEnemies.cs" />
     <Compile Include="Assets\Scripts\Elevator.cs" />
+    <Compile Include="Assets\Scripts\CheckPoint.cs" />
     <Compile Include="Assets\Scripts\Bone.cs" />
+    <Compile Include="Assets\Scripts\Bullet.cs" />
+    <Compile Include="Assets\Bublisher\3D Stylized Animated Dogs Kit\Scripts\AnimationButton.cs" />
     <Compile Include="Assets\UI pack\Scripts\FillValueNumber.cs" />
     <Compile Include="Assets\Scripts\MarioCamera.cs" />
+    <Compile Include="Assets\Scripts\MovingPlatform.cs" />
+    <Compile Include="Assets\Scripts\Hp.cs" />
+    <Compile Include="Assets\Bublisher\3D Stylized Animated Dogs Kit\Scripts\DemoController.cs" />
+    <Compile Include="Assets\Scripts\BasicEnemies.cs" />
     <Compile Include="Assets\Scripts\DeathBox.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Assets\Bublisher\3D Stylized Animated Dogs Kit\Documentation.txt" />
+    <None Include="Assets\Brawl Arena\ReadMe.txt" />
   </ItemGroup>
   <ItemGroup>
     <Reference Include="UnityEngine">

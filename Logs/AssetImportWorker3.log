@@ -1,0 +1,521 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.3/staging' branch; Version is '6000.3.4f1 (fdd3b8998ec4) revision 16634808'; Using compiler version '194234433'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-2240705" at "2026-01-30T04:39:03.2044569Z"
+OS: 'Windows 11  (10.0.26200) Professional' Language: 'ja' Physical Memory: 16087 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-01-30T04:39:03Z
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.3.4f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker3
+-projectPath
+C:/Users/2240705/Desktop/Projects/Chess
+-logFile
+Logs/AssetImportWorker3.log
+-srvPort
+55417
+-licensingIpc
+LicenseClient-2240705
+-job-worker-count
+7
+-background-job-worker-count
+8
+-gc-helper-count
+1
+-name
+AssetImport
+Successfully changed project path to: C:/Users/2240705/Desktop/Projects/Chess
+C:/Users/2240705/Desktop/Projects/Chess
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+Player connection [15060]  Target information:
+
+Player connection [15060]  * "[IP] 10.63.10.57 [Port] 0 [Flags] 2 [Guid] 3988912058 [EditorId] 3988912058 [Version] 1048832 [Id] WindowsEditor(7,2240705s) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [15060] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [15060] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 7
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 4.77 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 6000.3.4f1 (fdd3b8998ec4)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.3.4f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/2240705/Desktop/Projects/Chess/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce RTX 3050 Laptop GPU (ID=0x25a2)
+    Vendor:   NVIDIA
+    VRAM:     3962 MB
+    Driver:   32.0.15.9174
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.3.4f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.3.4f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.3.4f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56324
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.4f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.001251 seconds.
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.17.4+4293ba1
+  Session Id:              e0405cd1843441d584f69ced13010d60
+  Correlation Id:          ceac33dc02e07113216ef0f979c514d5
+  External correlation Id: 8506319575740061941
+  Machine Id:              ILJwOsEa8a4umf6teyns57eNs3A=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-2240705" (connect: 0.00s, validation: 0.00s, handshake: 1.04s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-2240705-notifications" at "2026-01-30T04:39:04.2446061Z"
+[Licensing::Module] Licensing Background thread has ended after 1.04s
+- Loaded All Assemblies, in  0.413 seconds
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.396 seconds
+Domain Reload Profiling: 808ms
+	BeginReloadAssembly (151ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (1ms)
+	RebuildCommonClasses (36ms)
+	RebuildNativeTypeToScriptingClass (12ms)
+	initialDomainReloadingComplete (47ms)
+	LoadAllAssembliesAndSetupDomain (166ms)
+		LoadAssemblies (149ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (163ms)
+			TypeCache.Refresh (161ms)
+				TypeCache.ScanAssembly (147ms)
+			BuildScriptInfoCaches (0ms)
+			ResolveRequiredComponents (0ms)
+	FinalizeReload (396ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (352ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (44ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (85ms)
+			ProcessInitializeOnLoadAttributes (138ms)
+			ProcessInitializeOnLoadMethodAttributes (81ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 15669467410950-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+- Loaded All Assemblies, in  0.834 seconds
+Refreshing native plugins compatible for Editor in 1.54 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.702 seconds
+Domain Reload Profiling: 1532ms
+	BeginReloadAssembly (181ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (5ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (29ms)
+	RebuildCommonClasses (35ms)
+	RebuildNativeTypeToScriptingClass (14ms)
+	initialDomainReloadingComplete (41ms)
+	LoadAllAssembliesAndSetupDomain (559ms)
+		LoadAssemblies (376ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (287ms)
+			TypeCache.Refresh (226ms)
+				TypeCache.ScanAssembly (210ms)
+			BuildScriptInfoCaches (49ms)
+			ResolveRequiredComponents (8ms)
+	FinalizeReload (702ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (490ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (2ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (124ms)
+			ProcessInitializeOnLoadAttributes (292ms)
+			ProcessInitializeOnLoadMethodAttributes (65ms)
+			AfterProcessingInitializeOnLoad (3ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (4ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
+Refreshing native plugins compatible for Editor in 1.03 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7000 unused Assets / (4.7 MB). Loaded Objects now: 7850.
+Memory consumption went from 175.2 MB to 170.5 MB.
+Total: 8.034000 ms (FindLiveObjects: 0.599200 ms CreateObjectMapping: 0.529000 ms MarkObjects: 4.899600 ms  DeleteObjects: 2.005500 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 872687.441083 seconds.
+  path: Packages/com.unity.shadergraph/GraphTemplates/Cross Pipeline/0_Particle Unlit.shadergraph
+  artifactKey: Guid(af66091e0eca0c04a9c3584ae867418a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Packages/com.unity.shadergraph/GraphTemplates/Cross Pipeline/0_Particle Unlit.shadergraph using Guid(af66091e0eca0c04a9c3584ae867418a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '9c87b8f19ece2cd19cab60f5033953dd') in 0.4816026 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
+
+========================================================================
+Received Import Request.
+  Time since last request: 120.450893 seconds.
+  path: Assets/Bublisher/3D Stylized Animated Dogs Kit/Prefabs/chihuahua.prefab
+  artifactKey: Guid(3e9ebf26f6c110142a94d7ad4f46b9f1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Bublisher/3D Stylized Animated Dogs Kit/Prefabs/chihuahua.prefab using Guid(3e9ebf26f6c110142a94d7ad4f46b9f1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'a83f7eeeee61768253d44874cc3b8bd1') in 0.1341218 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 478
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Bublisher/3D Stylized Animated Dogs Kit/Prefabs/pug.prefab
+  artifactKey: Guid(58ced539c013dab46a8a4af281cd1184) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Bublisher/3D Stylized Animated Dogs Kit/Prefabs/pug.prefab using Guid(58ced539c013dab46a8a4af281cd1184) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '42ac2d55d9428ee96f16b01a65171551') in 0.1037306 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 489
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/Brawl Arena/Prefabs/Bones_ChestB.prefab
+  artifactKey: Guid(c1c288bb2505b4e2d9e83e36cc85d196) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Brawl Arena/Prefabs/Bones_ChestB.prefab using Guid(c1c288bb2505b4e2d9e83e36cc85d196) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'dcd89901e6b65af52942ae57f05dffee') in 0.0192572 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000093 seconds.
+  path: Assets/Bublisher/3D Stylized Animated Dogs Kit/Scripts
+  artifactKey: Guid(197e65a1bf4b37f43813414d7423ec15) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Bublisher/3D Stylized Animated Dogs Kit/Scripts using Guid(197e65a1bf4b37f43813414d7423ec15) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '36be919be701e710c075d1cb6f35625f') in 0.003442 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Brawl Arena/Prefabs/Ground
+  artifactKey: Guid(7c0ca16ae43fc481ba364d406685ccab) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Brawl Arena/Prefabs/Ground using Guid(7c0ca16ae43fc481ba364d406685ccab) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '54a534febe56075ecdcf315831f71a48') in 0.0036787 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Brawl Arena/Scenes/ShowDown_Night.unity
+  artifactKey: Guid(60c349678c8a44130a68c71ae07b5efa) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Brawl Arena/Scenes/ShowDown_Night.unity using Guid(60c349678c8a44130a68c71ae07b5efa) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'ca5b5d1786a0da812e4e7be8c0aebe73') in 0.0181401 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Brawl Arena/Prefabs
+  artifactKey: Guid(e3d1117b023d540cca16137b82375236) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Brawl Arena/Prefabs using Guid(e3d1117b023d540cca16137b82375236) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '2eadc89218331f9ae77fc5bed938924f') in 0.0024988 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Brawl Arena/Models/Bone_ChestA.fbx
+  artifactKey: Guid(e2bcdb10c34254eed8511c9b5a678871) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Brawl Arena/Models/Bone_ChestA.fbx using Guid(e2bcdb10c34254eed8511c9b5a678871) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '930a3bfefe72feae8ee4a17cbb76b3e8') in 0.0283257 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/Brawl Arena/Materials/FlatRocks1.mat
+  artifactKey: Guid(d43252675ebf2496e82bbc87997c5ee9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Brawl Arena/Materials/FlatRocks1.mat using Guid(d43252675ebf2496e82bbc87997c5ee9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'cc1a044e5408c8d9a9109fc28eaf80ad') in 0.0062824 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Brawl Arena/Materials/FlatRocks2.mat
+  artifactKey: Guid(0cfe7bded54d4424694f99c70eecdaf4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Brawl Arena/Materials/FlatRocks2.mat using Guid(0cfe7bded54d4424694f99c70eecdaf4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'd2f75a9e536f80c5849bf7060fc0e197') in 0.0054163 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/Bublisher/3D Stylized Animated Dogs Kit/Documentation.txt
+  artifactKey: Guid(b7b8225903d59ad4f81441b7348def98) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Bublisher/3D Stylized Animated Dogs Kit/Documentation.txt using Guid(b7b8225903d59ad4f81441b7348def98) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'f15b2f60ffc5c909e3d887d7f99e5c4e') in 0.0057731 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Brawl Arena/Models/RockFlat6.fbx
+  artifactKey: Guid(9d0b7e771beff4e3187322aef09e2647) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Brawl Arena/Models/RockFlat6.fbx using Guid(9d0b7e771beff4e3187322aef09e2647) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '0e7e646cc6db96b3a71a03bd16a0f31a') in 0.006151 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Brawl Arena/Models/Grass_Tile_A.fbx
+  artifactKey: Guid(aa8163807389147e69685c66a16c069e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Brawl Arena/Models/Grass_Tile_A.fbx using Guid(aa8163807389147e69685c66a16c069e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '82bfe06faccea284e986b08c59ac3424') in 0.0101811 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Brawl Arena/Prefabs/Skull.prefab
+  artifactKey: Guid(dc48d9e02acd04cb786357a49b2aa38d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Brawl Arena/Prefabs/Skull.prefab using Guid(dc48d9e02acd04cb786357a49b2aa38d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'e14905d06fa3a0b5dbc32a971419423f') in 0.0061112 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Bublisher/3D Stylized Animated Dogs Kit/Scripts/AnimationButton.cs
+  artifactKey: Guid(478f287100d0f2f4997ef0372afe6b55) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Bublisher/3D Stylized Animated Dogs Kit/Scripts/AnimationButton.cs using Guid(478f287100d0f2f4997ef0372afe6b55) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '84cbf811f37a03fb197683e35a8e471f') in 0.0073348 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/Bublisher/3D Stylized Animated Dogs Kit/Prefabs/corgi.prefab
+  artifactKey: Guid(cc6b3e636f70b5044994ea3e192717ac) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Bublisher/3D Stylized Animated Dogs Kit/Prefabs/corgi.prefab using Guid(cc6b3e636f70b5044994ea3e192717ac) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'c0e3ba9e4d28f488109eb722ea6136a7') in 0.0843772 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 489
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Scenes/SampleScene.unity
+  artifactKey: Guid(99c9720ab356a0642a771bea13969a05) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scenes/SampleScene.unity using Guid(99c9720ab356a0642a771bea13969a05) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '507bd34ffcf1baed2da3035ce5513115') in 0.00351 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Bublisher/3D Stylized Animated Dogs Kit/Models/germanshepherd.fbx
+  artifactKey: Guid(20dc0560e4c96e7488e5466c80c543d8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Bublisher/3D Stylized Animated Dogs Kit/Models/germanshepherd.fbx using Guid(20dc0560e4c96e7488e5466c80c543d8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'aa714cfb44e661923b0c92540e68827a') in 0.0764799 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 439
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Brawl Arena/Prefabs/Wall_Tile_Block1.prefab
+  artifactKey: Guid(81044204068d943dd8e46160655d2108) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Brawl Arena/Prefabs/Wall_Tile_Block1.prefab using Guid(81044204068d943dd8e46160655d2108) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'aed317158dbb487359f6403961463d81') in 0.0076459 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Bublisher/3D Stylized Animated Dogs Kit/DemoScene/SampleScene.unity
+  artifactKey: Guid(9fc0d4010bbf28b4594072e72b8655ab) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Bublisher/3D Stylized Animated Dogs Kit/DemoScene/SampleScene.unity using Guid(9fc0d4010bbf28b4594072e72b8655ab) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'ca37351db8cbafa8b2538a5b2ac0caf2') in 0.0040717 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Bublisher/3D Stylized Animated Dogs Kit/Textures/3D Stylized Animated Dogs Kit - Normal.png
+  artifactKey: Guid(6646a3659cb3cca4c8f063dfc0ff2028) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Bublisher/3D Stylized Animated Dogs Kit/Textures/3D Stylized Animated Dogs Kit - Normal.png using Guid(6646a3659cb3cca4c8f063dfc0ff2028) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'b7dc4bb9487bd362b4bfdaeeb7ff2f48') in 0.0424065 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Brawl Arena/Prefabs/RockFlat6.prefab
+  artifactKey: Guid(1ad33190abef140138c036ec06a5abb2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Brawl Arena/Prefabs/RockFlat6.prefab using Guid(1ad33190abef140138c036ec06a5abb2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'd6b6228d0d0dd8dac11ae64c6c2c0538') in 0.0065897 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Brawl Arena/Prefabs/Bone.prefab
+  artifactKey: Guid(16ee3b61fbc364e77a105a671c00086e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Brawl Arena/Prefabs/Bone.prefab using Guid(16ee3b61fbc364e77a105a671c00086e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '7a260d22956cdb8a0aa67b6c331ad682') in 0.0059383 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Brawl Arena/Prefabs/Grass_Tile_Night.prefab
+  artifactKey: Guid(51510de34f82041149d25090ec962e10) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Brawl Arena/Prefabs/Grass_Tile_Night.prefab using Guid(51510de34f82041149d25090ec962e10) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'ac7e68ae2ffb57c3f08d7602fc9d11fd') in 0.0082246 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Brawl Arena/Models/RockFlat5.fbx
+  artifactKey: Guid(890c79e0ff37741bd8ac9c6fc142ce6b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Brawl Arena/Models/RockFlat5.fbx using Guid(890c79e0ff37741bd8ac9c6fc142ce6b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '4a0b14258eb5b9121a38b91d93507783') in 0.0089237 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Bublisher/3D Stylized Animated Dogs Kit/Models/chihuahua.fbx
+  artifactKey: Guid(4f4179b83c6f2364299c06b052ef897b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Bublisher/3D Stylized Animated Dogs Kit/Models/chihuahua.fbx using Guid(4f4179b83c6f2364299c06b052ef897b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '71510fbe4ba54695453326a3a1a180d3') in 0.0772876 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 440
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Bublisher/3D Stylized Animated Dogs Kit/Animator Controllers/GermanShepherdOverrideController.overrideController
+  artifactKey: Guid(151411bbb09d0514ca13a9fea4c9e877) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Bublisher/3D Stylized Animated Dogs Kit/Animator Controllers/GermanShepherdOverrideController.overrideController using Guid(151411bbb09d0514ca13a9fea4c9e877) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'd40328054306fc8232264272d10c0e78') in 0.0698634 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 62
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Brawl Arena
+  artifactKey: Guid(2cde164b189a14ed8b58d7facdad5b32) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Brawl Arena using Guid(2cde164b189a14ed8b58d7facdad5b32) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '3d97663e71c2d59edf75ddf169569bb0') in 0.0031508 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/Brawl Arena/Models/RockFlat4.fbx
+  artifactKey: Guid(52bdd3d5ea601442c9ef1ac7b8348637) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Brawl Arena/Models/RockFlat4.fbx using Guid(52bdd3d5ea601442c9ef1ac7b8348637) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'ff69f92a8ef080098844162e8eca767e') in 0.0063541 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Bublisher/3D Stylized Animated Dogs Kit/Animator Controllers/PugOverrideController.overrideController
+  artifactKey: Guid(96beb9ec4a8afac458dfd013ed3b6c7f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Bublisher/3D Stylized Animated Dogs Kit/Animator Controllers/PugOverrideController.overrideController using Guid(96beb9ec4a8afac458dfd013ed3b6c7f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '1cbb1619b359e3018b9c2170a462cae4') in 0.0737764 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 62
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Brawl Arena/Prefabs/RockFlat4.prefab
+  artifactKey: Guid(2944dff329d524836ba4d6970e962362) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Brawl Arena/Prefabs/RockFlat4.prefab using Guid(2944dff329d524836ba4d6970e962362) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '9da359a4c46c58f9d3ad7b4b3f11502f') in 0.0055168 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Brawl Arena/Models/RockFlat3.fbx
+  artifactKey: Guid(251345886a7d24fd6a8a4a7d15c538ff) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Brawl Arena/Models/RockFlat3.fbx using Guid(251345886a7d24fd6a8a4a7d15c538ff) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'c2fa098a4a02b85cb387bb1b1376dfe8') in 0.0068254 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Bublisher/3D Stylized Animated Dogs Kit/Animator Controllers
+  artifactKey: Guid(ef42ec78ed047f64cae5eefe6ce8b7f9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Bublisher/3D Stylized Animated Dogs Kit/Animator Controllers using Guid(ef42ec78ed047f64cae5eefe6ce8b7f9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '8dcaafce990159705c9015637be5501d') in 0.0030255 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Brawl Arena/Models/Wall_Tile_Block1.fbx
+  artifactKey: Guid(ad82c5049c72343dc8ea8683c18b8df6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Brawl Arena/Models/Wall_Tile_Block1.fbx using Guid(ad82c5049c72343dc8ea8683c18b8df6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '026f83cb83fd1542ae21d826ae1670ee') in 0.0104635 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/Bublisher/3D Stylized Animated Dogs Kit
+  artifactKey: Guid(1441a845cd9150546b07f8ad96495cf8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Bublisher/3D Stylized Animated Dogs Kit using Guid(1441a845cd9150546b07f8ad96495cf8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'ec5d063a7a574f5d70f77f84d6ab0529') in 0.002619 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Brawl Arena/Models/Chest.fbx
+  artifactKey: Guid(4643c2b3b89cb4f5d8d5e78a7aefcfff) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Brawl Arena/Models/Chest.fbx using Guid(4643c2b3b89cb4f5d8d5e78a7aefcfff) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '23e6005f3bc0870995bbd9f2bf58d394') in 0.0143418 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Brawl Arena/ReadMe.txt
+  artifactKey: Guid(4ccefb5770c1b407cbe1f751fdb10174) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Brawl Arena/ReadMe.txt using Guid(4ccefb5770c1b407cbe1f751fdb10174) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '9ec17da9443889a2942545cdc84a8bcd') in 0.0038379 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0

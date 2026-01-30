@@ -6,7 +6,7 @@ public class MarioCamera : MonoBehaviour
 
     [Header("Position")]
     public Vector3 offset = new Vector3(0, 3f, -6f);
-    public float followSmooth = 5f;
+    public float followSmooth = 3f;
 
     [Header("Rotation")]
     public float rotateSpeed = 120f;
