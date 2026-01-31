@@ -1,3 +1,4 @@
+﻿using System.Buffers.Text;
 using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.SceneManagement;
@@ -22,10 +23,16 @@ public class CharacterControl : MonoBehaviour
     public int boneCount = 0;
     private float input;
 
+    private Animator animator;
+
+    private bool facingRight = true;
+    private float baseY;
 
     private void Start()
     {
         control = true;
+        animator = GetComponent<Animator>();
+        baseY = transform.localEulerAngles.y;
     }
 
     void Update()
@@ -36,6 +43,16 @@ public class CharacterControl : MonoBehaviour
             {
                 input = Input.GetKey(KeyCode.D) ? 1f : Input.GetKey(KeyCode.A) ? -1f : 0f;
 
+                //Turning
+                if (input > 0 && !facingRight)
+                {
+                    Flip(true);
+                }
+                else if (input < 0 && facingRight)
+                {
+                    Flip(false);
+                }
+
                 // Acceleration
                 if (input != 0f)
                 {
@@ -44,6 +61,7 @@ public class CharacterControl : MonoBehaviour
                     input * maxSpeed,
                     acceleration * Time.deltaTime
                     );
+                   
                 }
                 else
                 {
@@ -54,6 +72,12 @@ public class CharacterControl : MonoBehaviour
                     deceleration * Time.deltaTime
                     );
                 }
+
+                bool isMoving = Mathf.Abs(velocity.x) > 0.0f;
+                animator.SetBool("Moving", isMoving);
+
+               
+
                 if (Input.GetKey(KeyCode.Space) && onGround)
                 {
                     velocity.y = jumpForce;
@@ -68,7 +92,18 @@ public class CharacterControl : MonoBehaviour
             }
 
             gameObject.transform.position += velocity * Time.deltaTime;
+
+            if (input > 0 && !facingRight)
+{
+    Flip(true);
+}
+else if (input < 0 && facingRight)
+{
+    Flip(false);
+}
+
         }
+
 
 
         if (!vulnerable)
@@ -115,5 +150,16 @@ public class CharacterControl : MonoBehaviour
     {
         transform.position = checkpoint;
         velocity = Vector3.zero;
+    }
+
+    void Flip(bool faceRight)
+    {
+        facingRight = faceRight;
+
+        transform.localRotation = Quaternion.Euler(
+        0f,
+            baseY + (faceRight ? 0f : 180f),
+            0f
+        );
     }
 }
