@@ -1,5 +1,6 @@
 using Unity.VisualScripting;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 using UnityEngine.Windows;
 using Input = UnityEngine.Input;
 
@@ -67,7 +68,7 @@ public class CharacterControl : MonoBehaviour
             }
 
             gameObject.transform.position += velocity * Time.deltaTime;
-    }
+        }
 
 
         if (!vulnerable)
@@ -77,6 +78,11 @@ public class CharacterControl : MonoBehaviour
             {
                 vulnerable = true;
             }
+        }
+
+        if(hp <= 0)
+        {
+            SceneManager.LoadScene("GameOver");
         }
 
     }

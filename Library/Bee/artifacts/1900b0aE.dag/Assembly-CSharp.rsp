@@ -491,9 +491,11 @@
 "Assets/Scripts/Hp.cs"
 "Assets/Scripts/HurtBox.cs"
 "Assets/Scripts/MarioCamera.cs"
+"Assets/Scripts/MenuButtons.cs"
 "Assets/Scripts/MovingPlatform.cs"
 "Assets/Scripts/Ouchies.cs"
 "Assets/Scripts/ShootingEnemies.cs"
+"Assets/Scripts/Timer.cs"
 "Assets/UI pack/Scripts/FillValueNumber.cs"
 -langversion:9.0
 /deterministic
