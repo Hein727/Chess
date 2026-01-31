@@ -82,6 +82,8 @@ public class CharacterControl : MonoBehaviour
                 {
                     velocity.y = jumpForce;
                     onGround = false;
+
+             
                 }
                 if (Input.GetKey(KeyCode.LeftShift))
                 {

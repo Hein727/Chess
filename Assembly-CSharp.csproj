@@ -64,6 +64,7 @@
     <Compile Include="Assets\Scripts\GAMECLEAR.cs" />
     <Compile Include="Assets\Scripts\HurtBox.cs" />
     <Compile Include="Assets\Scripts\Timer.cs" />
+    <Compile Include="Assets\Scripts\AudioManager.cs" />
     <Compile Include="Assets\Scripts\Ouchies.cs" />
     <Compile Include="Assets\Scripts\ShootingEnemies.cs" />
     <Compile Include="Assets\Scripts\CharacterControl.cs" />
