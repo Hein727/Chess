@@ -62,12 +62,8 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Assets\TutorialInfo\Scripts\Editor\ReadmeEditor.cs" />
-    <Compile Include="Assets\Resources\3D Rule Tiles\Scripts\Editor\RuleTileSOEditor.cs" />
-    <Compile Include="Assets\Resources\3D Rule Tiles\Scripts\Editor\RuleEditor.cs" />
-    <Compile Include="Assets\Resources\3D Rule Tiles\Scripts\Editor\Tilemap3DRuleTiles.cs" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Assets\Resources\3D Rule Tiles\Scripts\Editor\RuleTileSO_UXML.uxml" />
+    <Compile Include="Assets\HaniJahanDesign\FreePack\Editor\MyAssetWelcome.cs" />
+    <Compile Include="Assets\HaniJahanDesign\FreePack\Editor\MyAssetWelcomeAuto.cs" />
   </ItemGroup>
   <ItemGroup>
     <Reference Include="UnityEngine">

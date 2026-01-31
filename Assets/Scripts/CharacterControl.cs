@@ -10,7 +10,7 @@ public class CharacterControl : MonoBehaviour
     public float acceleration = 1.5f;
     public float maxSpeed = 5f;
     public float jumpForce = 5f;
-    public bool onGround = false;  
+    public bool onGround = false;
     public Vector3 velocity = Vector3.zero;
     public float deceleration = 2f;
     public float iFrameDuration = 3f;
@@ -80,7 +80,7 @@ public class CharacterControl : MonoBehaviour
             }
         }
 
-        if(hp <= 0)
+        if (hp <= 0)
         {
             SceneManager.LoadScene("GameOver");
         }
