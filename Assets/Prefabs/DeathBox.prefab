@@ -10,7 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 4346496733091555916}
   - component: {fileID: 7037482369916043742}
-  - component: {fileID: 5897122557879896772}
+  - component: {fileID: -5101340123981215560}
   m_Layer: 0
   m_Name: DeathBox
   m_TagString: Untagged
@@ -54,7 +54,7 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1, y: 1, z: 1}
   m_Center: {x: 0, y: 0, z: 0}
---- !u!114 &5897122557879896772
+--- !u!114 &-5101340123981215560
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -63,6 +63,6 @@ MonoBehaviour:
   m_GameObject: {fileID: 7697013854721566304}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c0acdb44c9e84f04b82dc84cda8a69da, type: 3}
+  m_Script: {fileID: 11500000, guid: 7307b124bf8636540b18b4cd16ddd1ac, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DeathBox

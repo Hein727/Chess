@@ -1,54 +1,26 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\10156\\Downloads\\Chess\\",
+  "WorkspaceRootPath": "C:\\Users\\2240705\\Desktop\\Projects\\Chess\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{501BD3FF-7F48-2366-810A-1677FF50E37F}|Assembly-CSharp.csproj|C:\\Users\\10156\\Downloads\\Chess\\assets\\scripts\\bone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{501BD3FF-7F48-2366-810A-1677FF50E37F}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\bone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{501BD3FF-7F48-2366-810A-1677FF50E37F}|Assembly-CSharp.csproj|c:\\users\\10156\\downloads\\chess\\assets\\scripts\\charactercontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{501BD3FF-7F48-2366-810A-1677FF50E37F}|Assembly-CSharp.csproj|c:\\users\\2240705\\desktop\\projects\\chess\\assets\\scripts\\charactercontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{501BD3FF-7F48-2366-810A-1677FF50E37F}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\charactercontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{501BD3FF-7F48-2366-810A-1677FF50E37F}|Assembly-CSharp.csproj|C:\\Users\\10156\\Downloads\\Chess\\assets\\scripts\\gameclear.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{501BD3FF-7F48-2366-810A-1677FF50E37F}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\gameclear.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{501BD3FF-7F48-2366-810A-1677FF50E37F}|Assembly-CSharp.csproj|C:\\Users\\2240705\\Desktop\\Projects\\Chess\\assets\\materials\\bonecount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{501BD3FF-7F48-2366-810A-1677FF50E37F}|Assembly-CSharp.csproj|solutionrelative:assets\\materials\\bonecount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{501BD3FF-7F48-2366-810A-1677FF50E37F}|Assembly-CSharp.csproj|C:\\Users\\10156\\Downloads\\Chess\\assets\\scripts\\ui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{501BD3FF-7F48-2366-810A-1677FF50E37F}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\ui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{501BD3FF-7F48-2366-810A-1677FF50E37F}|Assembly-CSharp.csproj|C:\\Users\\10156\\Downloads\\Chess\\assets\\scripts\\checkpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{501BD3FF-7F48-2366-810A-1677FF50E37F}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\checkpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{501BD3FF-7F48-2366-810A-1677FF50E37F}|Assembly-CSharp.csproj|C:\\Users\\10156\\Downloads\\Chess\\assets\\scripts\\mariocamera.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{501BD3FF-7F48-2366-810A-1677FF50E37F}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\mariocamera.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{501BD3FF-7F48-2366-810A-1677FF50E37F}|Assembly-CSharp.csproj|C:\\Users\\10156\\Downloads\\Chess\\assets\\scripts\\menubuttons.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{501BD3FF-7F48-2366-810A-1677FF50E37F}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\menubuttons.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{501BD3FF-7F48-2366-810A-1677FF50E37F}|Assembly-CSharp.csproj|C:\\Users\\10156\\Downloads\\Chess\\assets\\scripts\\timer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{501BD3FF-7F48-2366-810A-1677FF50E37F}|Assembly-CSharp.csproj|C:\\Users\\2240705\\Desktop\\Projects\\Chess\\assets\\scripts\\timer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{501BD3FF-7F48-2366-810A-1677FF50E37F}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\timer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{501BD3FF-7F48-2366-810A-1677FF50E37F}|Assembly-CSharp.csproj|C:\\Users\\10156\\Downloads\\Chess\\assets\\scripts\\bullet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{501BD3FF-7F48-2366-810A-1677FF50E37F}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\bullet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{501BD3FF-7F48-2366-810A-1677FF50E37F}|Assembly-CSharp.csproj|C:\\Users\\2240705\\Desktop\\Projects\\Chess\\assets\\scripts\\mariocamera.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{501BD3FF-7F48-2366-810A-1677FF50E37F}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\mariocamera.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{501BD3FF-7F48-2366-810A-1677FF50E37F}|Assembly-CSharp.csproj|C:\\Users\\10156\\Downloads\\Chess\\assets\\scripts\\deathbox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{501BD3FF-7F48-2366-810A-1677FF50E37F}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\deathbox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{501BD3FF-7F48-2366-810A-1677FF50E37F}|Assembly-CSharp.csproj|C:\\Users\\10156\\Downloads\\Chess\\assets\\scripts\\shootingenemies.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{501BD3FF-7F48-2366-810A-1677FF50E37F}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\shootingenemies.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{501BD3FF-7F48-2366-810A-1677FF50E37F}|Assembly-CSharp.csproj|C:\\Users\\10156\\Downloads\\Chess\\assets\\scripts\\movingplatform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{501BD3FF-7F48-2366-810A-1677FF50E37F}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\movingplatform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{501BD3FF-7F48-2366-810A-1677FF50E37F}|Assembly-CSharp.csproj|C:\\Users\\2240705\\Desktop\\Projects\\Chess\\assets\\scripts\\pausemenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{501BD3FF-7F48-2366-810A-1677FF50E37F}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\pausemenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -58,153 +30,82 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 4,
           "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "GAMECLEAR.cs",
-              "DocumentMoniker": "C:\\Users\\10156\\Downloads\\Chess\\Assets\\Scripts\\GAMECLEAR.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\GAMECLEAR.cs",
-              "ToolTip": "C:\\Users\\10156\\Downloads\\Chess\\Assets\\Scripts\\GAMECLEAR.cs",
-              "RelativeToolTip": "Assets\\Scripts\\GAMECLEAR.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
+              "Title": "Timer.cs",
+              "DocumentMoniker": "C:\\Users\\2240705\\Desktop\\Projects\\Chess\\Assets\\Scripts\\Timer.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Timer.cs",
+              "ToolTip": "C:\\Users\\2240705\\Desktop\\Projects\\Chess\\Assets\\Scripts\\Timer.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Timer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvxEAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-31T20:49:13.227Z"
+              "WhenOpened": "2026-02-01T14:07:10.206Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BoneCount.cs",
+              "DocumentMoniker": "C:\\Users\\2240705\\Desktop\\Projects\\Chess\\Assets\\Materials\\BoneCount.cs",
+              "RelativeDocumentMoniker": "Assets\\Materials\\BoneCount.cs",
+              "ToolTip": "C:\\Users\\2240705\\Desktop\\Projects\\Chess\\Assets\\Materials\\BoneCount.cs",
+              "RelativeToolTip": "Assets\\Materials\\BoneCount.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T14:00:35.328Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "UI.cs",
-              "DocumentMoniker": "C:\\Users\\10156\\Downloads\\Chess\\Assets\\Scripts\\UI.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\UI.cs",
-              "ToolTip": "C:\\Users\\10156\\Downloads\\Chess\\Assets\\Scripts\\UI.cs",
-              "RelativeToolTip": "Assets\\Scripts\\UI.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAApAAAAAAAAAA==",
+              "Title": "MarioCamera.cs",
+              "DocumentMoniker": "C:\\Users\\2240705\\Desktop\\Projects\\Chess\\Assets\\Scripts\\MarioCamera.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\MarioCamera.cs",
+              "ToolTip": "C:\\Users\\2240705\\Desktop\\Projects\\Chess\\Assets\\Scripts\\MarioCamera.cs",
+              "RelativeToolTip": "Assets\\Scripts\\MarioCamera.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwoAAAAOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-31T19:59:46.852Z"
+              "WhenOpened": "2026-02-01T13:41:46.089Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Bone.cs",
-              "DocumentMoniker": "C:\\Users\\10156\\Downloads\\Chess\\Assets\\Scripts\\Bone.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\Bone.cs",
-              "ToolTip": "C:\\Users\\10156\\Downloads\\Chess\\Assets\\Scripts\\Bone.cs",
-              "RelativeToolTip": "Assets\\Scripts\\Bone.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
+              "Title": "CharacterControl.cs",
+              "DocumentMoniker": "C:\\Users\\2240705\\Desktop\\Projects\\Chess\\Assets\\Scripts\\CharacterControl.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\CharacterControl.cs",
+              "ToolTip": "C:\\Users\\2240705\\Desktop\\Projects\\Chess\\Assets\\Scripts\\CharacterControl.cs",
+              "RelativeToolTip": "Assets\\Scripts\\CharacterControl.cs",
+              "ViewState": "AgIAALEAAAAAAAAAAAAxwOYAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-31T17:08:51.599Z",
+              "WhenOpened": "2026-02-01T13:39:46.182Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "CheckPoint.cs",
-              "DocumentMoniker": "C:\\Users\\10156\\Downloads\\Chess\\Assets\\Scripts\\CheckPoint.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\CheckPoint.cs",
-              "ToolTip": "C:\\Users\\10156\\Downloads\\Chess\\Assets\\Scripts\\CheckPoint.cs",
-              "RelativeToolTip": "Assets\\Scripts\\CheckPoint.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAADwvwwAAAAAAAAAAAAAAA==",
+              "Title": "PauseMenu.cs",
+              "DocumentMoniker": "C:\\Users\\2240705\\Desktop\\Projects\\Chess\\Assets\\Scripts\\PauseMenu.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PauseMenu.cs",
+              "ToolTip": "C:\\Users\\2240705\\Desktop\\Projects\\Chess\\Assets\\Scripts\\PauseMenu.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PauseMenu.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-31T17:08:15.068Z"
-            },
+              "WhenOpened": "2026-02-01T13:30:26.166Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 147,
+          "SelectedChildIndex": -1,
+          "Children": [
             {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "MarioCamera.cs",
-              "DocumentMoniker": "C:\\Users\\10156\\Downloads\\Chess\\Assets\\Scripts\\MarioCamera.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\MarioCamera.cs",
-              "ToolTip": "C:\\Users\\10156\\Downloads\\Chess\\Assets\\Scripts\\MarioCamera.cs",
-              "RelativeToolTip": "Assets\\Scripts\\MarioCamera.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAYAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-31T09:28:26.775Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "CharacterControl.cs",
-              "DocumentMoniker": "C:\\Users\\10156\\Downloads\\Chess\\Assets\\Scripts\\CharacterControl.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\CharacterControl.cs",
-              "ToolTip": "C:\\Users\\10156\\Downloads\\Chess\\Assets\\Scripts\\CharacterControl.cs",
-              "RelativeToolTip": "Assets\\Scripts\\CharacterControl.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAcwBwAAAAYAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-31T09:13:02.641Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "Timer.cs",
-              "DocumentMoniker": "C:\\Users\\10156\\Downloads\\Chess\\Assets\\Scripts\\Timer.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\Timer.cs",
-              "ToolTip": "C:\\Users\\10156\\Downloads\\Chess\\Assets\\Scripts\\Timer.cs",
-              "RelativeToolTip": "Assets\\Scripts\\Timer.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAADwvxYAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-31T09:09:14.933Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "MenuButtons.cs",
-              "DocumentMoniker": "C:\\Users\\10156\\Downloads\\Chess\\Assets\\Scripts\\MenuButtons.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\MenuButtons.cs",
-              "ToolTip": "C:\\Users\\10156\\Downloads\\Chess\\Assets\\Scripts\\MenuButtons.cs",
-              "RelativeToolTip": "Assets\\Scripts\\MenuButtons.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-31T07:54:56.071Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "MovingPlatform.cs",
-              "DocumentMoniker": "C:\\Users\\10156\\Downloads\\Chess\\Assets\\Scripts\\MovingPlatform.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\MovingPlatform.cs",
-              "ToolTip": "C:\\Users\\10156\\Downloads\\Chess\\Assets\\Scripts\\MovingPlatform.cs",
-              "RelativeToolTip": "Assets\\Scripts\\MovingPlatform.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-30T07:28:24.349Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "ShootingEnemies.cs",
-              "DocumentMoniker": "C:\\Users\\10156\\Downloads\\Chess\\Assets\\Scripts\\ShootingEnemies.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\ShootingEnemies.cs",
-              "ToolTip": "C:\\Users\\10156\\Downloads\\Chess\\Assets\\Scripts\\ShootingEnemies.cs",
-              "RelativeToolTip": "Assets\\Scripts\\ShootingEnemies.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAADwvxYAAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-30T07:01:38.384Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "DeathBox.cs",
-              "DocumentMoniker": "C:\\Users\\10156\\Downloads\\Chess\\Assets\\Scripts\\DeathBox.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\DeathBox.cs",
-              "ToolTip": "C:\\Users\\10156\\Downloads\\Chess\\Assets\\Scripts\\DeathBox.cs",
-              "RelativeToolTip": "Assets\\Scripts\\DeathBox.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-29T07:04:26.723Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "Bullet.cs",
-              "DocumentMoniker": "C:\\Users\\10156\\Downloads\\Chess\\Assets\\Scripts\\Bullet.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\Bullet.cs",
-              "ToolTip": "C:\\Users\\10156\\Downloads\\Chess\\Assets\\Scripts\\Bullet.cs",
-              "RelativeToolTip": "Assets\\Scripts\\Bullet.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-30T06:54:56.812Z"
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d3750d8a-574b-4fb3-b7e2-aa8af40e8231}"
             }
           ]
         }

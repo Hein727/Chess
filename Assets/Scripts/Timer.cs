@@ -4,7 +4,7 @@ using UnityEngine.UI;
 
 public class Timer : MonoBehaviour
 {
-    public float timeRemaining = 300f;
+    public float timeRemaining = 60f;
     public Text textout;
 
     private void Update()
